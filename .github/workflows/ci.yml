@@ -25,6 +25,9 @@ jobs:
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
 
+      - name: Generate tests from YAML specification
+        run: python generator/gen_tests.py
+
       - name: Run tests
         run: python -m pytest --verbose --junitxml=test-results.xml
 
