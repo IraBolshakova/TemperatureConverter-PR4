@@ -1,0 +1,10 @@
+language: python
+framework: pytest
+
+specification:
+  path: spec/temperature_converter.yaml
+
+generation:
+  output_dir: tests
+  output_file: test_generated_temperature_converter.py
+
